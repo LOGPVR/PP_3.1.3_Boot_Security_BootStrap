@@ -1,18 +1,28 @@
 <!DOCTYPE html>
-<html xmlns:th="http://thymeleaf.org">
+<html xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <title>Добро пожаловать</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-<h1>Spring Boot Security Demo</h1>
+<body class="bg-light d-flex align-items-center justify-content-center" style="height: 100vh;">
 
-<p>Тестовые учётные записи (создаются автоматически при запуске):</p>
-<ul>
-    <li><b>Администратор (роли ADMIN, USER):</b> логин <code>admin@mail.ru</code>, пароль <code>admin</code></li>
-    <li><b>Пользователь (роль USER):</b> логин <code>user@mail.ru</code>, пароль <code>user</code></li>
-</ul>
+<div class="card shadow-sm text-center" style="width: 450px;">
+    <div class="card-body p-4">
+        <h3 class="card-title mb-4">Spring Boot Security Demo</h3>
 
-<a th:href="@{/login}"><button>Войти в систему (Login)</button></a>
+        <div class="alert alert-info text-start">
+            <p class="mb-2"><b>Тестовые учётные записи:</b></p>
+            <ul class="mb-0 ps-3">
+                <li><b>Администратор:</b> <code>admin@mail.ru</code> / <code>admin</code></li>
+                <li><b>Пользователь:</b> <code>user@mail.ru</code> / <code>user</code></li>
+            </ul>
+        </div>
+
+        <a th:href="@{/login}" class="btn btn-primary w-100">Войти в систему (Login)</a>
+    </div>
+</div>
+
 </body>
 </html>
